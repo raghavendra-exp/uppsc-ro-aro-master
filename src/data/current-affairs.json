@@ -1,5 +1,285 @@
 [
   {
+    "id": "ca-2026-up-cultural-tech-dec",
+    "date": "2026-12-02",
+    "category": "Uttar Pradesh & Governance",
+    "title": {
+      "hi": "लखनऊ 'स्कूल ऑन व्हील्स', बरेली STPI केंद्र, अयोध्या 10वां दीपोत्सव एवं वाराणसी वस्त्र संयंत्र",
+      "en": "Lucknow 'School on Wheels', Bareilly 75th STPI Centre, Ayodhya 10th Deepotsav & Varanasi Textile Plant"
+    },
+    "summary100Words": {
+      "hi": "दिसंबर 2026 में न्यायमूर्ति विक्रम नाथ द्वारा लखनऊ से नालसा (NALSA) समर्थित 'स्कूल ऑन व्हील्स' योजना का शुभारंभ किया गया तथा उ.प्र. फिल्म विकास परिषद का पुनर्गठन हुआ। नवंबर 2026 में अयोध्या के 10वें दीपोत्सव में सरयू तट पर 26 लाख से अधिक दीयों का विश्व रिकॉर्ड बना एवं श्रीराम मंदिर को FSSAI की 'ईट राइट प्लेस ऑफ वर्शिप' रेटिंग मिली। बरेली में STPI का 75वां टेक केंद्र प्रारंभ हुआ तथा वाराणसी में अरविंद लिमिटेड का प्रमुख विनिर्माण संयंत्र उद्घाटित हुआ।",
+      "en": "In Dec 2026, Justice Vikram Nath launched NALSA's 'School on Wheels' in Lucknow alongside reconstitution of UP Film Development Council. In Nov 2026, Ayodhya's 10th Deepotsav lit 26+ lakh diyas while Ram Mandir earned FSSAI's 'Eat Right Place of Worship' rating. STPI opened its 75th centre in Bareilly and PM Modi inaugurated Arvind Limited's manufacturing plant in Varanasi."
+    },
+    "keyFacts": [
+      {
+        "hi": "स्कूल ऑन व्हील्स (1 दिसंबर 2026): लखनऊ से NALSA द्वारा विधिक साक्षरता व शिक्षा हेतु प्रारंभ।",
+        "en": "School on Wheels (Dec 1, 2026): Launched in Lucknow under NALSA."
+      },
+      {
+        "hi": "75वां STPI केंद्र: उत्तर प्रदेश के बरेली शहर में सॉफ्टवेयर टेक्नोलॉजी पार्क्स ऑफ इंडिया द्वारा स्थापित।",
+        "en": "75th STPI Centre: Inaugurated in Bareilly (Tier-II/III tech expansion)."
+      },
+      {
+        "hi": "अयोध्या 10वां दीपोत्सव (नवंबर 2026): 26 लाख+ दीये एवं राम मंदिर को FSSAI 'Eat Right Place of Worship' प्रमाणन।",
+        "en": "Ayodhya 10th Deepotsav: 26+ lakh diyas; Ram Temple received FSSAI Eat Right Place of Worship rating."
+      },
+      {
+        "hi": "उ.प्र. फिल्म विकास परिषद: नोएडा फिल्म सिटी व क्षेत्रीय सिनेमा प्रोत्साहन हेतु 3-वर्षीय कार्यकाल के साथ पुनर्गठित।",
+        "en": "UP Film Development Council reconstituted for Noida Film City & local cinema."
+      }
+    ],
+    "upRelevance": {
+      "hi": "उ.प्र. में टियर-2 शहरों (बरेली, वाराणसी) में आईटी व औद्योगिक विकेंद्रीकरण तथा सांस्कृतिक पर्यटन का संगम।",
+      "en": "Decentralizes tech & textiles to Bareilly/Varanasi alongside spiritual tourism governance."
+    },
+    "roAroRelevance": {
+      "hi": "उ.प्र. विशेष करंट अफेयर्स (प्रारंभिक परीक्षा में सीधे 2-3 तथ्यात्मक प्रश्न संभावित)।",
+      "en": "Direct factoids for UPPSC RO/ARO Prelims UP Special Current Affairs."
+    },
+    "mcqs": [
+      {
+        "question": {
+          "hi": "सॉफ्टवेयर टेक्नोलॉजी पार्क्स ऑफ इंडिया (STPI) का 75वां केंद्र उत्तर प्रदेश के किस नगर में उद्घाटित किया गया?",
+          "en": "In which city of Uttar Pradesh was India's 75th Software Technology Parks of India (STPI) centre inaugurated?"
+        },
+        "options": {
+          "hi": [
+            "आगरा",
+            "बरेली",
+            "मुरादाबाद",
+            "प्रयागराज"
+          ],
+          "en": [
+            "Agra",
+            "Bareilly",
+            "Moradabad",
+            "Prayagraj"
+          ]
+        },
+        "answer": 1,
+        "explanation": {
+          "hi": "STPI ने टियर-2/3 शहरों में AI, IoT व साइबर सुरक्षा शोध को बढ़ावा देने हेतु अपना 75वां केंद्र बरेली में स्थापित किया।",
+          "en": "STPI inaugurated its 75th centre in Bareilly to promote AI, IoT, and agritech R&D."
+        }
+      }
+    ],
+    "revisionCard": {
+      "hi": "उ.प्र. दिस./नव. 2026: 75वां STPI बरेली | स्कूल ऑन व्हील्स लखनऊ (NALSA) | राम मंदिर (FSSAI Eat Right) | अरविंद टेक्सटाइल वाराणसी।",
+      "en": "UP Nov/Dec 2026: 75th STPI Bareilly | School on Wheels Lucknow | Ram Temple FSSAI Eat Right | Arvind Plant Varanasi."
+    },
+    "source": "UP Information Dept / PIB / Drishti Current Affairs"
+  },
+  {
+    "id": "ca-2026-up-link-expressways-rail",
+    "date": "2026-11-20",
+    "category": "Uttar Pradesh & Infrastructure",
+    "title": {
+      "hi": "उ.प्र. के 4 नए लिंक एक्सप्रेसवे, बुलेट ट्रेन 'नॉर्दर्न कॉरिडोर' एवं वाराणसी नमो ब्रिज",
+      "en": "UP's 4 New Link Expressways, Bullet Train Northern Corridor & Varanasi Namo Bridge"
+    },
+    "summary100Words": {
+      "hi": "उत्तर प्रदेश कैबिनेट ने ₹17,542 करोड़ की लागत से लगभग 322 किमी लंबे 4 नए लिंक एक्सप्रेसवे (फर्रुखाबाद लिंक, आगरा-लखनऊ से पूर्वांचल लिंक, झांसी बुंदेलखंड लिंक एवं जेवर-गंगा एक्सप्रेसवे लिंक) को मंजूरी दी है। साथ ही, दिल्ली–आगरा–कानपुर–लखनऊ–अयोध्या–प्रयागराज–वाराणसी 'उत्तरी बुलेट ट्रेन कॉरिडोर' तथा वाराणसी में गंगा नदी पर ₹2,657 करोड़ की लागत वाले 2.5 किमी लंबे डबल-डेकर 'नमो ब्रिज' (ऊपर 6-लेन सड़क, नीचे 4 रेल लाइन) को स्वीकृति मिली है, जो राज्य के मल्टीमॉडल लॉजिस्टिक्स को ऐतिहासिक गति प्रदान करेगा।",
+      "en": "The UP Cabinet cleared ~322 km of 4 new link expressways worth ₹17,542 crore (Farrukhabad, Agra-Lucknow to Purvanchal, Jhansi Bundelkhand, and Jewar–Ganga Expressway links). Alongside, the Delhi–Agra–Kanpur–Lucknow–Ayodhya–Prayagraj–Varanasi Bullet Train Northern Corridor and Varanasi's 2.5-km double-decker Namo Bridge (6-lane road + 4 rail tracks, ₹2,657 Cr) were approved."
+    },
+    "keyFacts": [
+      {
+        "hi": "4 नए लिंक एक्सप्रेसवे की कुल लंबाई: ~322 किमी (लागत ₹17,542 करोड़)।",
+        "en": "4 Link Expressways total ~322 km at ₹17,542 crore outlay."
+      },
+      {
+        "hi": "जेवर लिंक एक्सप्रेसवे: नोएडा अंतरराष्ट्रीय हवाई अड्डे को गंगा एक्सप्रेसवे से जोड़ेगा।",
+        "en": "Jewar Link connects Noida International Airport directly to Ganga Expressway."
+      },
+      {
+        "hi": "नमो ब्रिज (वाराणसी): गंगा पर 2.5 किमी लंबा डबल-डेकर सड़क-सह-रेल पुल (लक्ष्य 2029)।",
+        "en": "Varanasi Namo Bridge: 2.5 km double-decker road-cum-rail bridge over Ganga."
+      },
+      {
+        "hi": "नॉर्दर्न बुलेट ट्रेन कॉरिडोर: दिल्ली से लखनऊ की यात्रा लगभग 2 घंटे 12 मिनट में।",
+        "en": "Northern Bullet Train Corridor cuts Delhi–Lucknow travel time to ~2h 12m."
+      }
+    ],
+    "upRelevance": {
+      "hi": "उत्तर प्रदेश में एक्सप्रेसवे, हाई-स्पीड रेल एवं हवाई कनेक्टिविटी के समन्वय से 1 ट्रिलियन डॉलर अर्थव्यवस्था की नींव मजबूत।",
+      "en": "Cements UP's status as India's premier logistics & expressway hub driving its $1T GDP roadmap."
+    },
+    "roAroRelevance": {
+      "hi": "प्रारंभिक उ.प्र. समसामयिकी एवं मुख्य परीक्षा जीएस-1/निबंध (अवसंरचना व आर्थिक विकास) हेतु अत्यंत उपयोगी।",
+      "en": "High-yield for Prelims UP Current Affairs and Mains Infrastructure/Economic Essays."
+    },
+    "mcqs": [
+      {
+        "question": {
+          "hi": "वाराणसी में गंगा नदी पर स्वीकृत डबल-डेकर सड़क-सह-रेल पुल 'नमो ब्रिज' की संरचना क्या है?",
+          "en": "What is the approved structure of the double-decker Namo Bridge over River Ganga in Varanasi?"
+        },
+        "options": {
+          "hi": [
+            "ऊपर 4-लेन सड़क व नीचे 2 रेल लाइन",
+            "ऊपर 6-लेन सड़क व नीचे 4 रेल लाइन",
+            "ऊपर 8-लेन सड़क व नीचे मेट्रो",
+            "केवल 6-लेन पैदल व सड़क पुल"
+          ],
+          "en": [
+            "4-lane road + 2 rail tracks",
+            "6-lane road + 4 rail lines",
+            "8-lane road + metro",
+            "6-lane road bridge only"
+          ]
+        },
+        "answer": 1,
+        "explanation": {
+          "hi": "2.5 किमी लंबा नमो ब्रिज ₹2,657 करोड़ की लागत से ऊपर 6-लेन सड़क और नीचे 4 रेल लाइनों वाले डबल-डेकर प्रारूप में बनेगा।",
+          "en": "The 2.5-km ₹2,657 Cr double-decker Namo Bridge combines a 6-lane upper road deck with 4 lower rail tracks."
+        }
+      }
+    ],
+    "revisionCard": {
+      "hi": "उ.प्र. अवसंरचना 2026: 4 नए लिंक एक्सप्रेसवे (₹17,542 Cr), नमो ब्रिज वाराणसी (6-लेन रोड + 4 रेल), दिल्ली-लखनऊ-वाराणसी बुलेट ट्रेन कॉरिडोर।",
+      "en": "UP Infra 2026: 4 Link Expressways (₹17,542 Cr), Varanasi Namo Bridge, Northern Bullet Train Corridor."
+    },
+    "source": "UP Cabinet Press Briefing / Ministry of Railways"
+  },
+  {
+    "id": "ca-2026-cop31-agrivoltaics-sagarmanthan",
+    "date": "2026-11-18",
+    "category": "Environment & Climate Governance",
+    "title": {
+      "hi": "कॉप-31 जलवायु सम्मेलन (अंताल्या), एग्रीवोल्टाइक्स 2026 व सागरमंथन समुद्री संवाद",
+      "en": "COP31 Antalya Climate Summit, 7th Agrivoltaics World Conference & Sagarmanthan 2026"
+    },
+    "summary100Words": {
+      "hi": "नवंबर 2026 में तुर्किये के अंताल्या में COP31 जलवायु परिवर्तन सम्मेलन आयोजित हुआ (तुर्किये अध्यक्षता एवं ऑस्ट्रेलिया वार्ता नेतृत्व), जिसमें जलवायु वित्त (NCQG) और अद्यतन NDC लक्ष्यों पर सहमति बनी। अक्टूबर 2026 में नई दिल्ली में 7वां एग्रीवोल्टाइक्स विश्व सम्मेलन (कृषि भूमि के साथ सौर ऊर्जा उत्पादन का दोहरा उपयोग) तथा 75+ देशों की भागीदारी वाला 'सागरमंथन 2026' समुद्री संवाद आयोजित हुआ। अक्टूबर 2026 में यशोभूमि में 10वीं इंडिया मोबाइल कांग्रेस (6G रोडमैप व AI) तथा DRI की 'स्मगलिंग इन इंडिया रिपोर्ट 2025-26' भी जारी हुई।",
+      "en": "COP31 Climate Conference convened in Antalya, Türkiye in Nov 2026 (jointly steered with Australia) prioritizing NCQG climate finance operationalization and NDCs. In Oct 2026, New Delhi hosted the 7th Agrivoltaics World Conference (dual agricultural-solar land use), Sagarmanthan 2026 maritime dialogue (75+ nations), 10th India Mobile Congress (6G & AI) at Yashobhoomi, and DRI's Smuggling in India Report 2025-26."
+    },
+    "keyFacts": [
+      {
+        "hi": "COP31 (नवंबर 2026): अंताल्या, तुर्किये (ऑस्ट्रेलिया वार्ता अध्यक्ष)।",
+        "en": "COP31 (Nov 2026): Held in Antalya, Türkiye with Australia leading negotiations."
+      },
+      {
+        "hi": "7वां एग्रीवोल्टाइक्स विश्व सम्मेलन (अक्टूबर 2026, नई दिल्ली): कृषि और सौर पीवी ऊर्जा का समन्वित उपयोग।",
+        "en": "7th Agrivoltaics World Conference (Oct 2026, New Delhi): Dual farming + solar generation."
+      },
+      {
+        "hi": "सागरमंथन 2026: 75 से अधिक देशों के साथ बंदरगाह-नेतृत्व विकास एवं ब्लू इकोनॉमी मंच।",
+        "en": "Sagarmanthan 2026: Global maritime & port-led blue economy forum (75+ nations)."
+      },
+      {
+        "hi": "10वीं इंडिया मोबाइल कांग्रेस (IMC 2026): यशोभूमि नई दिल्ली में स्वदेशी 6G और एआई प्रदर्शनी।",
+        "en": "10th India Mobile Congress: Indigenous 6G roadmap and AI at Yashobhoomi, Delhi."
+      }
+    ],
+    "upRelevance": {
+      "hi": "बुंदेलखंड सौर पार्कों तथा उ.प्र. कृषि क्षेत्र में एग्रीवोल्टाइक्स एवं पीएम-कुसुम मॉडल के विस्तार से सीधा जुड़ाव।",
+      "en": "Directly applicable to UP Bundelkhand solar parks and PM-KUSUM agrivoltaic scaling."
+    },
+    "roAroRelevance": {
+      "hi": "पर्यावरण, विज्ञान-प्रौद्योगिकी एवं आंतरिक सुरक्षा (DRI रिपोर्ट) के प्रमुख प्रारंभिक प्रश्न।",
+      "en": "High-yield Prelims questions across Environment, Sci-Tech, and Internal Security."
+    },
+    "mcqs": [
+      {
+        "question": {
+          "hi": "नवंबर 2026 में संयुक्त राष्ट्र जलवायु परिवर्तन सम्मेलन (COP31) का आयोजन किस शहर में हुआ?",
+          "en": "In which city was the UN Climate Change Conference (COP31) hosted in November 2026?"
+        },
+        "options": {
+          "hi": [
+            "बाकू, अज़रबैजान",
+            "बेलेम, ब्राज़ील",
+            "अंताल्या, तुर्किये",
+            "शर्म अल-शेख, मिस्र"
+          ],
+          "en": [
+            "Baku, Azerbaijan",
+            "Belem, Brazil",
+            "Antalya, Türkiye",
+            "Sharm El-Sheikh, Egypt"
+          ]
+        },
+        "answer": 2,
+        "explanation": {
+          "hi": "नवंबर 2026 में COP31 का आयोजन अंताल्या (तुर्किये) में हुआ, जिसमें तुर्किये ने अध्यक्षता की और ऑस्ट्रेलिया ने वार्ता का नेतृत्व किया।",
+          "en": "COP31 took place in Antalya, Türkiye in November 2026."
+        }
+      }
+    ],
+    "revisionCard": {
+      "hi": "पर्यावरण व सम्मेलन 2026: COP31 अंताल्या | एग्रीवोल्टाइक्स व सागरमंथन (नई दिल्ली) | 10वां IMC यशोभूमि | DRI स्मगलिंग रिपोर्ट 2025-26।",
+      "en": "Climate & Tech 2026: COP31 Antalya | Agrivoltaics & Sagarmanthan Delhi | 10th IMC 6G | DRI Report."
+    },
+    "source": "UNFCCC / PIB India / DRI Report"
+  },
+  {
+    "id": "ca-2026-brics-summit-delhi",
+    "date": "2026-09-13",
+    "category": "International Relations & Summits",
+    "title": {
+      "hi": "नई दिल्ली में 18वां ब्रिक्स शिखर सम्मेलन (सितंबर 2026) एवं 21वां जी-20 शिखर सम्मेलन",
+      "en": "18th BRICS Summit in New Delhi (Sep 2026) & 21st G20 Summit (Dec 2026)"
+    },
+    "summary100Words": {
+      "hi": "भारत की अध्यक्षता में 12-13 सितंबर 2026 को नई दिल्ली में 18वां ब्रिक्स शिखर सम्मेलन संपन्न हुआ, जिसकी थीम 'लचीलापन, नवाचार, सहयोग और स्थिरता के लिए निर्माण' (Building for Resilience, Innovation, Cooperation and Sustainability) थी। इसमें 'नई दिल्ली घोषणापत्र' स्वीकार कर बहुपक्षीय संस्थाओं (UNSC, IMF) के सुधार तथा ग्लोबल साउथ के वित्तीय सहयोग पर जोर दिया गया। दिसंबर 2026 में मियामी (यूएसए) में आयोजित 21वें जी-20 शिखर सम्मेलन में वैश्विक आपूर्ति शृंखला लचीलेपन और ऊर्जा संक्रमण पर विमर्श हुआ।",
+      "en": "Chaired by India on Sept 12–13, 2026, the 18th BRICS Summit in New Delhi adopted the New Delhi Declaration under the theme 'Building for Resilience, Innovation, Cooperation and Sustainability'. It emphasized UNSC/IMF reforms and Global South financial architecture. In Dec 2026, the 21st G20 Summit in Miami focused on supply chain resilience and clean energy transitions."
+    },
+    "keyFacts": [
+      {
+        "hi": "18वां ब्रिक्स शिखर सम्मेलन 2026: मेजबान भारत (नई दिल्ली, 12-13 सितंबर 2026)।",
+        "en": "18th BRICS Summit (Sep 2026): Hosted by India in New Delhi."
+      },
+      {
+        "hi": "BRICS 2026 थीम: Building for Resilience, Innovation, Cooperation and Sustainability.",
+        "en": "Theme: Building for Resilience, Innovation, Cooperation and Sustainability."
+      },
+      {
+        "hi": "21वां जी-20 शिखर सम्मेलन (दिसंबर 2026): मियामी, संयुक्त राज्य अमेरिका में आयोजित।",
+        "en": "21st G20 Summit (Dec 2026): Convened in Miami, USA."
+      }
+    ],
+    "upRelevance": {
+      "hi": "भारत की ग्लोबल साउथ कूटनीति और अंतरराष्ट्रीय मंचों में बढ़ते कद का प्रत्यक्ष प्रमाण।",
+      "en": "Reinforces India's bridging role between Global South and major economic blocs."
+    },
+    "roAroRelevance": {
+      "hi": "अंतरराष्ट्रीय संगठन व शिखर सम्मेलन खंड से प्रारंभिक व मुख्य परीक्षा (निबंध) के लिए अत्यंत महत्वपूर्ण।",
+      "en": "Top-priority topic for Prelims Summits/IR MCQs and Mains Foreign Policy essay."
+    },
+    "mcqs": [
+      {
+        "question": {
+          "hi": "सितंबर 2026 में भारत की अध्यक्षता में 18वें ब्रिक्स शिखर सम्मेलन का आयोजन कहाँ किया गया?",
+          "en": "Where was the 18th BRICS Summit hosted under India's chairship in September 2026?"
+        },
+        "options": {
+          "hi": [
+            "गांधीनगर",
+            "नई दिल्ली",
+            "वाराणसी",
+            "बेंगलुरु"
+          ],
+          "en": [
+            "Gandhinagar",
+            "New Delhi",
+            "Varanasi",
+            "Bengaluru"
+          ]
+        },
+        "answer": 1,
+        "explanation": {
+          "hi": "12-13 सितंबर 2026 को भारत की मेजबानी में 18वां ब्रिक्स शिखर सम्मेलन नई दिल्ली में आयोजित हुआ और 'नई दिल्ली घोषणापत्र' अपनाया गया।",
+          "en": "India hosted the 18th BRICS Summit in New Delhi on Sept 12-13, 2026."
+        }
+      }
+    ],
+    "revisionCard": {
+      "hi": "ब्रिक्स 2026: 18वां संस्करण, नई दिल्ली (सितंबर 2026) | जी-20 2026: 21वां संस्करण, मियामी (दिसंबर 2026)।",
+      "en": "BRICS 2026: 18th Summit, New Delhi (Sep 2026) | G20 2026: 21st Summit, Miami (Dec 2026)."
+    },
+    "source": "Ministry of External Affairs / Summit Communiqué"
+  },
+  {
     "id": "ca-2026-up-ai-city",
     "date": "2026-08-15",
     "category": "Uttar Pradesh",
@@ -12,11 +292,26 @@
       "en": "The Government of Uttar Pradesh has accelerated the development of India's first dedicated Artificial Intelligence (AI) City spanning 40 acres in the Nadarganj industrial corridor of Lucknow. Implemented through UP Electronics Corporation Limited (UPECL), the flagship zone will integrate tier-one global technology conglomerates, specialized AI research institutions, incubation hubs, and Grade-A commercial infrastructure. The project plays a catalytic role in realizing UP's vision of becoming a $1-Trillion economy by transitioning the state into a premier digital capital."
     },
     "keyFacts": [
-      { "hi": "परियोजना स्थल: नादरगंज, अमौसी हवाई अड्डे के निकट, लखनऊ।", "en": "Location: Nadarganj near Amausi Airport, Lucknow." },
-      { "hi": "कुल क्षेत्रफल: लगभग 40 एकड़ समर्पित विशेष आईटी/एआई क्षेत्र।", "en": "Land footprint: Approximately 40 acres prime industrial IT zone." },
-      { "hi": "नोडल एजेंसी: यूपी इलेक्ट्रॉनिक्स कॉर्पोरेशन लिमिटेड (UPECL)।", "en": "Nodal Implementing Agency: UP Electronics Corporation Limited." },
-      { "hi": "उद्देश्य: भारत के प्रथम समर्पित कृत्रिम बुद्धिमत्ता शहर का निर्माण।", "en": "Objective: Establishing India's first state-sponsored AI innovation city." },
-      { "hi": "संबंधित राज्य लक्ष्य: उत्तर प्रदेश को 1 ट्रिलियन डॉलर की अर्थव्यवस्था बनाना।", "en": "Strategic Alignment: Accelerating UP's $1 Trillion GDP milestone." }
+      {
+        "hi": "परियोजना स्थल: नादरगंज, अमौसी हवाई अड्डे के निकट, लखनऊ।",
+        "en": "Location: Nadarganj near Amausi Airport, Lucknow."
+      },
+      {
+        "hi": "कुल क्षेत्रफल: लगभग 40 एकड़ समर्पित विशेष आईटी/एआई क्षेत्र।",
+        "en": "Land footprint: Approximately 40 acres prime industrial IT zone."
+      },
+      {
+        "hi": "नोडल एजेंसी: यूपी इलेक्ट्रॉनिक्स कॉर्पोरेशन लिमिटेड (UPECL)।",
+        "en": "Nodal Implementing Agency: UP Electronics Corporation Limited."
+      },
+      {
+        "hi": "उद्देश्य: भारत के प्रथम समर्पित कृत्रिम बुद्धिमत्ता शहर का निर्माण।",
+        "en": "Objective: Establishing India's first state-sponsored AI innovation city."
+      },
+      {
+        "hi": "संबंधित राज्य लक्ष्य: उत्तर प्रदेश को 1 ट्रिलियन डॉलर की अर्थव्यवस्था बनाना।",
+        "en": "Strategic Alignment: Accelerating UP's $1 Trillion GDP milestone."
+      }
     ],
     "upRelevance": {
       "hi": "उत्तर प्रदेश के लखनऊ में स्थापित होने के कारण यह राज्य की औद्योगिक व आईटी नीति का मुख्य आकर्षण है।",
@@ -33,8 +328,18 @@
           "en": "In which city of Uttar Pradesh is India's first dedicated 'AI City' being developed?"
         },
         "options": {
-          "hi": ["नोएडा", "लखनऊ", "वाराणसी", "कानपुर"],
-          "en": ["Noida", "Lucknow", "Varanasi", "Kanpur"]
+          "hi": [
+            "नोएडा",
+            "लखनऊ",
+            "वाराणसी",
+            "कानपुर"
+          ],
+          "en": [
+            "Noida",
+            "Lucknow",
+            "Varanasi",
+            "Kanpur"
+          ]
         },
         "answer": 1,
         "explanation": {
@@ -48,8 +353,18 @@
           "en": "Which is the nodal implementing agency for the Lucknow AI City project?"
         },
         "options": {
-          "hi": ["यूपीसीडा (UPSIDA)", "यूपी इलेक्ट्रॉनिक्स कॉर्पोरेशन (UPECL)", "यीडा (YEIDA)", "यूपीएलसी"],
-          "en": ["UPSIDA", "UP Electronics Corporation (UPECL)", "YEIDA", "UPLC"]
+          "hi": [
+            "यूपीसीडा (UPSIDA)",
+            "यूपी इलेक्ट्रॉनिक्स कॉर्पोरेशन (UPECL)",
+            "यीडा (YEIDA)",
+            "यूपीएलसी"
+          ],
+          "en": [
+            "UPSIDA",
+            "UP Electronics Corporation (UPECL)",
+            "YEIDA",
+            "UPLC"
+          ]
         },
         "answer": 1,
         "explanation": {
@@ -77,11 +392,26 @@
       "en": "Marking a milestone in the National Perspective Plan for river interlinking, the Ken-Betwa Link Project (KBLP) has entered an advanced implementation phase. The initiative channels surplus monsoon discharge from Madhya Pradesh's Ken basin to the water-stressed Betwa basin in Uttar Pradesh via the Daudhan Dam complex and a 221-km link canal. Benefiting UP's Bundelkhand districts including Banda, Mahoba, Jhansi, and Lalitpur, the project guarantees perennial irrigation over 2.5 lakh hectares while resolving severe regional drinking water crises."
     },
     "keyFacts": [
-      { "hi": "यह भारत की प्रथम राष्ट्रीय नदी जोड़ो (Interlinking of Rivers) परियोजना है।", "en": "India's first project launched under the National River Interlinking initiative." },
-      { "hi": "दौधन बांध (Daudhan Dam) केन नदी पर निर्मित किया जा रहा है।", "en": "The core Daudhan Dam is engineered across the Ken river." },
-      { "hi": "लाभान्वित उ.प्र. जिले: बांदा, महोबा, झांसी एवं ललितपुर (बुंदेलखंड)।", "en": "Beneficiary UP districts: Banda, Mahoba, Jhansi, and Lalitpur." },
-      { "hi": "पन्ना टाइगर रिजर्व (म.प्र.) का आंशिक भाग जलमग्न क्षेत्र में आता है।", "en": "Portion of Panna Tiger Reserve falls under the reservoir submergence zone." },
-      { "hi": "परियोजना लागत में केंद्र व राज्यों का अनुपात 90:5:5 है।", "en": "Funding pattern: 90% Central Grant, 5% each from MP and UP." }
+      {
+        "hi": "यह भारत की प्रथम राष्ट्रीय नदी जोड़ो (Interlinking of Rivers) परियोजना है।",
+        "en": "India's first project launched under the National River Interlinking initiative."
+      },
+      {
+        "hi": "दौधन बांध (Daudhan Dam) केन नदी पर निर्मित किया जा रहा है।",
+        "en": "The core Daudhan Dam is engineered across the Ken river."
+      },
+      {
+        "hi": "लाभान्वित उ.प्र. जिले: बांदा, महोबा, झांसी एवं ललितपुर (बुंदेलखंड)।",
+        "en": "Beneficiary UP districts: Banda, Mahoba, Jhansi, and Lalitpur."
+      },
+      {
+        "hi": "पन्ना टाइगर रिजर्व (म.प्र.) का आंशिक भाग जलमग्न क्षेत्र में आता है।",
+        "en": "Portion of Panna Tiger Reserve falls under the reservoir submergence zone."
+      },
+      {
+        "hi": "परियोजना लागत में केंद्र व राज्यों का अनुपात 90:5:5 है।",
+        "en": "Funding pattern: 90% Central Grant, 5% each from MP and UP."
+      }
     ],
     "upRelevance": {
       "hi": "बुंदेलखंड उत्तर प्रदेश का सबसे गंभीर जल संकटग्रस्त क्षेत्र है; यह परियोजना सीधे वहां के किसानों के जीवन से जुड़ी है।",
@@ -98,8 +428,18 @@
           "en": "Which two rivers are being interlinked under India's first national river linking project?"
         },
         "options": {
-          "hi": ["गंगा एवं यमुना", "केन एवं बेतवा", "नर्मदा एवं ताप्ती", "गोदावरी एवं कृष्णा"],
-          "en": ["Ganga and Yamuna", "Ken and Betwa", "Narmada and Tapti", "Godavari and Krishna"]
+          "hi": [
+            "गंगा एवं यमुना",
+            "केन एवं बेतवा",
+            "नर्मदा एवं ताप्ती",
+            "गोदावरी एवं कृष्णा"
+          ],
+          "en": [
+            "Ganga and Yamuna",
+            "Ken and Betwa",
+            "Narmada and Tapti",
+            "Godavari and Krishna"
+          ]
         },
         "answer": 1,
         "explanation": {
@@ -113,5 +453,76 @@
       "en": "Ken-Betwa Link: India's 1st river link project, Daudhan Dam, benefits Bundelkhand in UP & MP."
     },
     "source": "Ministry of Jal Shakti, Government of India"
+  },
+  {
+    "id": "ca-2026-up-budget-highlights",
+    "date": "2026-02-11",
+    "category": "Uttar Pradesh Economy & Budget",
+    "title": {
+      "hi": "उत्तर प्रदेश बजट 2026-27: ₹9.13 लाख करोड़ का महा-परिव्यय एवं राजकोषीय अनुशासन",
+      "en": "Uttar Pradesh Budget 2026-27: ₹9.13 Lakh Crore Outlay & $1-Trillion Economy Roadmap"
+    },
+    "summary100Words": {
+      "hi": "वित्त मंत्री सुरेश कुमार खन्ना द्वारा प्रस्तुत उत्तर प्रदेश बजट 2026-27 का कुल आकार ₹9,12,696.35 करोड़ (पिछले वर्ष से ~12.9% अधिक) रहा, जिसमें ₹43,565.33 करोड़ नई योजनाओं हेतु आवंटित हैं। राजकोषीय घाटा जीएसडीपी (अनुमानित ₹39.8 लाख करोड़) के 3% पर सीमित रखते हुए 1.6% का राजस्व अधिशेष तथा कुल व्यय का 19.5% पूंजीगत परिव्यय (CapEx) रखा गया। शिक्षा क्षेत्र को सर्वाधिक 12.4%, कृषि को 9% व स्वास्थ्य को 6% आवंटन के साथ सभी 75 जिलों में 2-2 'सीएम मॉडल कम्पोजिट स्कूल' एवं ₹575 करोड़ से सरदार वल्लभभाई पटेल रोजगार जोन घोषित हुए।",
+      "en": "Presented by Finance Minister Suresh Kumar Khanna, UP Budget 2026-27 totals ₹9,12,696.35 crore (+12.9% YoY) with ₹43,565.33 Cr for new schemes. Maintaining fiscal deficit at 3% of GSDP (projected ₹39.8L Cr) and revenue surplus at 1.6%, CapEx sits at 19.5%. Education received 12.4%, Agriculture 9%, Health 6%, alongside CM Model Composite Schools across all 75 districts and Sardar Patel Industrial Zones."
+    },
+    "keyFacts": [
+      {
+        "hi": "कुल बजट आकार (2026-27): ₹9,12,696.35 करोड़; नई योजनाएं: ₹43,565.33 करोड़।",
+        "en": "Total Outlay: ₹9,12,696.35 Cr; New Schemes: ₹43,565.33 Cr."
+      },
+      {
+        "hi": "प्रमुख क्षेत्रवार आवंटन: शिक्षा (12.4%), कृषि (9%), चिकित्सा व स्वास्थ्य (6%)।",
+        "en": "Allocations: Education (12.4%), Agriculture (9%), Health (6%)."
+      },
+      {
+        "hi": "राजकोषीय मानक: राजकोषीय घाटा GSDP का 3%, राजस्व अधिशेष 1.6%, पूंजीगत व्यय 19.5%।",
+        "en": "Fiscal Deficit: 3% GSDP; Revenue Surplus: 1.6%; Capital Outlay: 19.5%."
+      },
+      {
+        "hi": "आईआईटी कानपुर (नोएडा कैंपस) में ₹281.03 करोड़ से डीप-टेक यू-हब (Deep Tech U-Hub) को मंजूरी।",
+        "en": "₹281.03 Cr Deep Tech U-Hub cleared at IIT Kanpur's Noida campus."
+      }
+    ],
+    "upRelevance": {
+      "hi": "UPPSC RO/ARO प्रारंभिक व मुख्य परीक्षा में राज्य बजट के आंकड़ों व योजनाओं पर हर वर्ष 3-4 प्रश्न पूछे जाते हैं।",
+      "en": "Every UPPSC RO/ARO exam asks 3-4 direct data questions from the latest UP State Budget."
+    },
+    "roAroRelevance": {
+      "hi": "प्रारंभिक (अर्थव्यवस्था व यूपी विशेष) तथा मुख्य परीक्षा निबंध (1 ट्रिलियन डॉलर अर्थव्यवस्था) हेतु अनिवार्य तथ्य।",
+      "en": "Indispensable statistics for Prelims Economy/UP GK and Mains $1T economy essays."
+    },
+    "mcqs": [
+      {
+        "question": {
+          "hi": "उत्तर प्रदेश बजट 2026-27 का कुल अनुमानित आकार कितना है?",
+          "en": "What is the total estimated outlay of the Uttar Pradesh Budget 2026-27?"
+        },
+        "options": {
+          "hi": [
+            "₹7,36,437 करोड़",
+            "₹8,08,736 करोड़",
+            "₹9,12,696.35 करोड़",
+            "₹10,05,210 करोड़"
+          ],
+          "en": [
+            "₹7,36,437 Cr",
+            "₹8,08,736 Cr",
+            "₹9,12,696.35 Cr",
+            "₹10,05,210 Cr"
+          ]
+        },
+        "answer": 2,
+        "explanation": {
+          "hi": "उ.प्र. के वित्त मंत्री सुरेश खन्ना द्वारा प्रस्तुत बजट 2026-27 का कुल आकार ₹9,12,696.35 करोड़ है, जिसमें शिक्षा को सर्वाधिक 12.4% आवंटन मिला।",
+          "en": "UP Budget 2026-27 stands at ₹9,12,696.35 crore with education receiving the highest sectoral share (12.4%)."
+        }
+      }
+    ],
+    "revisionCard": {
+      "hi": "उ.प्र. बजट 2026-27: ₹9,12,696.35 Cr | शिक्षा 12.4% | कृषि 9% | घाटा 3% GSDP | CapEx 19.5%।",
+      "en": "UP Budget 2026-27: ₹9,12,696.35 Cr | Edu 12.4% | Agri 9% | Deficit 3% | CapEx 19.5%."
+    },
+    "source": "PRS India / UP Finance Department"
   }
 ]

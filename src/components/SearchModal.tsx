@@ -6,9 +6,11 @@ import pyqsData from '../data/pyqs.json';
 import draftingData from '../data/drafting.json';
 import essayData from '../data/essay-topics.json';
 import subjectsData from '../data/subjects.json';
+import tutorialsData from '../data/tutorials.json';
+import currentAffairsData from '../data/current-affairs.json';
 
 interface SearchResultItem {
-  type: 'question' | 'pyq' | 'drafting' | 'essay' | 'subject';
+  type: 'question' | 'pyq' | 'drafting' | 'essay' | 'subject' | 'tutorial' | 'current-affairs';
   id: string;
   title: string;
   subtitle: string;
@@ -55,8 +57,10 @@ export const SearchModal: React.FC<SearchModalProps> = ({ onNavigate }) => {
     'fundamental rights': ['मौलिक अधिकार', 'मूल अधिकार', 'rights', 'article 32'],
     'संविधान': ['constitution', 'polity', 'राजव्यवस्था'],
     'constitution': ['संविधान', 'polity'],
-    'पत्र': ['drafting', 'official letter', 'शासकीय पत्र', 'कार्यालय ज्ञाप', 'परिपत्र'],
-    'निबंध': ['essay', '600 word', 'निबंध'],
+    'पत्र': ['drafting', 'official letter', 'शासकीय पत्र', 'कार्यालय ज्ञाप', 'परिपत्र', 'अनुस्मारक'],
+    'निबंध': ['essay', '800 word', '1200 word', 'निबंध', 'निबन्ध'],
+    'व्याकरण': ['grammar', 'manak', 'मानक', 'संधि', 'समास', 'वर्तनी'],
+    'टंकण': ['typing', 'kruti dev', 'mangal', '25 wpm', 'aro'],
     '1857': ['क्रांति', 'revolt', 'विद्रोह', 'मंगल पांडे', 'झांसी'],
     'उत्तर प्रदेश': ['up gk', 'uttar pradesh', 'यूपी', 'लखनऊ']
   };
@@ -120,7 +124,35 @@ export const SearchModal: React.FC<SearchModalProps> = ({ onNavigate }) => {
           title: e.title[language],
           subtitle: e.understanding[language],
           targetTab: 'essay',
-          category: language === 'hi' ? 'निबंध विषय (600 शब्द)' : 'Essay Topic'
+          category: language === 'hi' ? 'निबंध विषय (800/1200 शब्द)' : 'Essay Topic (800/1200W)'
+        });
+      }
+    });
+
+    // 3b. Search Master Book Tutorials
+    (tutorialsData as any[]).forEach(t => {
+      if (matchesQuery(t.title.hi) || matchesQuery(t.title.en) || matchesQuery(t.subtitle.hi)) {
+        hits.push({
+          type: 'tutorial',
+          id: t.id,
+          title: `${t.chapterNumber}: ${t.title[language]}`,
+          subtitle: t.subtitle[language],
+          targetTab: 'tutorials',
+          category: language === 'hi' ? 'मास्टर बुक अध्याय' : 'Master Book Chapter'
+        });
+      }
+    });
+
+    // 3c. Search Current Affairs 2026
+    currentAffairsData.forEach(ca => {
+      if (matchesQuery(ca.title.hi) || matchesQuery(ca.title.en) || matchesQuery(ca.summary100Words.hi)) {
+        hits.push({
+          type: 'current-affairs',
+          id: ca.id,
+          title: ca.title[language],
+          subtitle: `${ca.date} • ${ca.category}`,
+          targetTab: 'notices',
+          category: language === 'hi' ? 'समसामयिकी 2026' : 'Current Affairs 2026'
         });
       }
     });

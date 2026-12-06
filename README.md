@@ -1,6 +1,8 @@
 # UPPSC RO/ARO Master
-> **Complete Review Officer & Assistant Review Officer Preparation System**  
+> **Complete Review Officer & Assistant Review Officer Preparation System (2026 Official Pattern)**  
 > *समीक्षा अधिकारी एवं सहायक समीक्षा अधिकारी संपूर्ण डिजिटल तैयारी प्रणाली*
+
+🌐 **Live Website:** [https://raghavendra-exp.github.io/uppsc-ro-aro-master/](https://raghavendra-exp.github.io/uppsc-ro-aro-master/)
 
 ---
 
@@ -8,89 +10,63 @@
 
 **"Prepare smarter. Practice deeper. Write better."**
 
-**UPPSC RO/ARO Master** is an integrated, scientific, bilingual competitive-examination platform built for aspirants of the Uttar Pradesh Public Service Commission (UPPSC) Review Officer (RO / समीक्षा अधिकारी) and Assistant Review Officer (ARO / सहायक समीक्षा अधिकारी) examinations.
+**UPPSC RO/ARO Master** is a bilingual (Hindi + English), textbook-grade competitive-examination platform aligned with the official **UPPSC Advt. No. A-4/E-1/2026** (501 Vacancies, 800-Mark Conventional Mains Pattern).
 
-The platform guides an aspirant seamlessly across the complete preparation lifecycle:
-$$\text{ZERO} \longrightarrow \text{FOUNDATION} \longrightarrow \text{CONCEPT} \longrightarrow \text{PRACTICE} \longrightarrow \text{PYQ} \longrightarrow \text{MAINS} \longrightarrow \text{DRAFTING} \longrightarrow \text{ESSAY} \longrightarrow \text{MOCK} \longrightarrow \text{REVISION}$$
+$$\text{ZERO} \longrightarrow \text{FOUNDATION} \longrightarrow \text{MASTER BOOK} \longrightarrow \text{PRACTICE} \longrightarrow \text{PYQ} \longrightarrow \text{MAINS} \longrightarrow \text{DRAFTING} \longrightarrow \text{TYPING} \longrightarrow \text{ESSAY} \longrightarrow \text{REVISION}$$
 
 ---
 
 ## 🚀 Key Features
 
-### 1. Versioned Syllabus & "What Changed?" Comparison
-- Structured under `/data/exams/ro-aro/`:
-  - `ro-aro-2026.json` (CURRENT Official Baseline)
-  - `ro-aro-2023.json` (ARCHIVED Cycle)
-  - `ro-aro-current.json` (Active Pointer & Verified Timestamp)
-- Dynamic comparison engine detailing changes in OTR mandates, O-Level equivalence GOs, and evaluation protocols.
+### 1. Official 2026 Syllabus & Notification Center (`Advt No. A-4/E-1/2026`)
+- Structured under `/src/data/exams/ro-aro/`:
+  - `ro-aro-2026.json` (**CURRENT** Official 800-Mark Conventional Pattern, 501 Vacancies)
+  - `ro-aro-2023.json` (**ARCHIVED** 400-Mark Pattern for Side-by-Side Comparison)
+  - `ro-aro-current.json` (Active Version Pointer & Verified Timestamp)
+- Complete department-wise vacancy breakdown (RO/ARO Secretariat, UPPSC, Board of Revenue, Advocate General), CM Fellowship weightage rules, UP Anti-Cheat Act 2024 provisions, and **2026 Current Affairs Dossier + Interactive MCQs**.
 
-### 2. Preliminary Examination Engine (200 Questions / 200 Marks)
-- **Paper I: General Studies (140 Questions / 140 Marks / 120 Mins)**
+### 2. Master Book — 18 Textbook-Grade Study Chapters (`src/data/tutorials.json`)
+- Comprehensive chapters synthesized from standard texts (M. Laxmikanth, Spectrum, Bipin Chandra, Nitin Singhania, G.C. Leong, Shankar IAS, Lexicon Ethics, Aditya/Arihant Hindi, UP Special):
+  - Indian Polity, Constituent Assembly & UP Panchayati Raj / Governance Institutions
+  - Indian History (Ancient, Medieval, 1857 Revolt & National Movement) + Art, Culture & UP Heritage
+  - Geography (India, World & Disaster Management / UP Vulnerability)
+  - Indian Economy, Budget, RBI & Agriculture
+  - Ecology, Biodiversity & Environmental Legislation
   - General Science (Physics, Chemistry, Biology)
-  - History of India (Ancient, Medieval, Modern)
-  - High-priority **Indian National Movement (1857-1947)** timeline with UP Connection & PYQs
-  - Indian Polity & Constitution (Articles, Amendments, Panchayats)
-  - Indian Economy, Commerce & Agriculture
-  - Population & Urbanization (Census 2011)
-  - World & Indian Geography
-  - **Uttar Pradesh Special Knowledge** (ODOP, Culture, History, Geography, Fairs, Expressways)
-  - Current National & International Affairs
-  - General Intelligence (Reasoning)
-- **Paper II: General Hindi (60 Questions / 60 Marks / 60 Mins)**
-  - All 6 official syllabus topics: विलोम शब्द, वाक्य एवं वर्तनी शुद्धि, अनेक शब्दों के लिए एक शब्द, तत्सम एवं तद्भव शब्द, विशेष्य एवं विशेषण, पर्यायवाची शब्द.
-  - Dedicated 55+ score mastery drills.
+  - **Ethics, Integrity & Human Values in Civil Administration (GS-II)**
+  - **General Hindi Grammar (30-Chapter Synthesis)** & **Central Hindi Directorate Manak Vyakaran**
 
-### 3. Mains Examination Engine (400 Marks)
-- **Paper I: General Studies (120 Questions / 120 Marks)**
-- **Paper II: General Hindi & Drafting (160 Marks)**
-  - **Part A Conventional (100 Marks):**
-    - Passage Précis & Underlined Explanation
-    - Tabular Précis Formulation of Government Letters
-    - 9 Official Correspondence Formats (Official, D.O., Office Memo, Memo, Circular, Communiqué, Annotation, Report, Reminder)
-    - **Drafting Practice Simulator** with automated rule-based structural checking (Heading, Letter No., Subject, Salutation, Body, Subscription, Authority)
-    - Administrative & Commercial Terminology (English $\leftrightarrow$ Hindi)
-    - Idioms & Phrases (मुहावरे एवं लोकोक्तियाँ)
-    - Computer Knowledge (e-Office, DSC, Networking, Cyber Safety)
-  - **Part B Objective Vocabulary (60 Marks)**
-- **Paper III: Hindi Essay Engine (120 Marks)**
-  - 3 Essays $\times$ 40 Marks, 600 words each.
-  - Sections A, B, and C with 10-step blueprints, dimensions, quotations, UP perspective, live word counter, timer, and self-evaluation checklists.
+### 3. Preliminary Examination Engine (200 Questions / 200 Marks)
+- **Paper I: General Studies (140 Questions / 140 Marks / 120 Mins)** — 1/3 (`0.33`) negative marking.
+- **Paper II: General Hindi (60 Questions / 60 Marks / 60 Mins)** — Antonyms, Sentence & Spelling Correction, One-Word Substitution, Tatsam-Tadbhav, Adjectives, Synonyms.
 
-### 4. 1,000+ Practice Question Bank & PYQs (2013-2024)
-- 1,050+ authentic bilingual questions with full explanations and syllabus mapping.
-- Official PYQ explorer with empirical trend analysis.
+### 4. Mains Examination Engine (800 Marks Conventional • 4 Papers $\times$ 200 Marks)
+- **Paper I: General Studies – I (200 Marks):** 10 Short (8M / 75w) + 10 Long (12M / 125w) descriptive questions with model answers and rubrics.
+- **Paper II: General Studies – II (200 Marks):** Polity, Governance, Economy, Agriculture, Ethics & Integrity descriptive questions.
+- **Paper III: General Hindi & Official Drafting Lab (200 Marks):**
+  - **10 Official Correspondence Formats:** Official Letter, D.O. Letter, Office Memorandum, Circular, Tabular Précis, Office Order, Reminder, Notification/Press Release, Secretariat Noting, and Administrative Enquiry Report.
+  - **Central Hindi Directorate Manak Vyakaran Tab:** 10 foundational orthography rules + 40 high-frequency UPPSC spelling traps.
+  - **Rule-based Drafting Simulator**, Administrative Terminology, Idioms, and Computer Knowledge.
+- **Paper IV: Hindi Essay Lab (200 Marks):**
+  - **2 Mandatory Essays:** Section 1 (80 Marks / 800 Words) + Section 2 (120 Marks / 1200 Words).
+  - **20 Expected Essays with Full Model Exemplars**, PESTLE blueprints, quotations, UP perspective, copy tool, live word counter, and countdown timer.
 
-### 5. Mock Test Simulator & Negative Marking
-- Configurable negative marking ($0.33$ / $1/3\text{rd}$).
-- Real-time countdown timer, question palette, section switching, and instant detailed scorecard with review.
+### 5. ARO Computer Typing Simulator (`Kruti Dev 010` & `Mangal Inscript`)
+- Embedded web font `Kruti_Dev_010.ttf` (Remington Typewriter layout) and `Mangal` (Inscript Unicode layout).
+- Official **5-minute countdown timer**, Gross/Net WPM, Accuracy %, Backspace counter, on-screen virtual keyboard guide, and official **25 WPM (Hindi) / 30 WPM (English)** qualification badge.
 
-### 6. Error Notebook ("My Mistakes") & Spaced Repetition
-- Automatic tracking of missed questions into a dedicated review notebook.
-- Spaced revision schedules ($1, 3, 7, 15, 30$ day intervals) based on the Ebbinghaus forgetting curve.
-- Smart Weakness Engine identifying lowest accuracy domains and generating rescue drills.
-
-### 7. Rapid Revision & Interactive Flashcards
-- 100/500/1000 high-yield fact drills.
-- 3D flip flashcards (Known / Review Later).
-- Proven examination elimination tricks.
-
-### 8. Standard Books & NCERT 6-12 Mapping
-- Direct chapter-to-syllabus mapping for M. Laxmikanth, Dr. Hardev Bahri, Bipan Chandra, G.C. Leong, Ghatna Chakra, and Class 11-12 NCERTs.
-- 100% copyright safe: academic outlines without hosting pirated PDFs.
-
-### 9. Official Notification Center
-- Verified recruitment tracking, vacancy statistics (RO 322, ARO 40, etc.), typing criteria (25 wpm Hindi on computer in Kruti Dev 010 / Mangal), and direct links to official UPPSC portals.
+### 6. 1,051+ Practice Bank, PYQs (2010–2023), Mock Mocks & Spaced Revision
+- Timed full-length mock simulations with 0.33 negative marking.
+- Error Notebook ("My Mistakes"), Spaced Repetition ($1, 3, 7, 15, 30$ days), Flashcards, and NCERT Class 6–12 + Standard Book Mapping.
 
 ---
 
 ## 🛠 Tech Stack
 
-- **Framework**: React 19 + TypeScript + Vite 6
-- **Styling**: Tailwind CSS (Dark/Light mode, authoritative saffron/amber & imperial navy palette)
-- **Icons**: Lucide React
-- **Animations / Effects**: Canvas Confetti
-- **State & Storage**: Pure Client-Side React Context + LocalStorage (Zero backend, Zero login required)
-- **Deployment**: GitHub Pages via GitHub Actions
+- **Frontend**: React 18 + TypeScript + Vite 6
+- **Styling**: Tailwind CSS (Dark/Light mode, Kruti Dev 010 + Noto Sans Devanagari fonts)
+- **State & Persistence**: Client-Side React Context + `localStorage` (Zero backend, offline-friendly)
+- **Deployment**: GitHub Pages via GitHub Actions (Node 22)
 
 ---
 
@@ -98,7 +74,7 @@ $$\text{ZERO} \longrightarrow \text{FOUNDATION} \longrightarrow \text{CONCEPT} \
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/uppsc-ro-aro-master.git
+git clone https://github.com/raghavendra-exp/uppsc-ro-aro-master.git
 cd uppsc-ro-aro-master
 
 # 2. Install dependencies
@@ -114,19 +90,6 @@ npm run build
 
 ---
 
-## 🌐 Deploying to GitHub Pages
-
-1. Push this repository to GitHub.
-2. In your repository on GitHub, navigate to **Settings** $\to$ **Pages**.
-3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
-4. The `.github/workflows/deploy.yml` workflow will automatically build and deploy the application to:
-   `https://<your-username>.github.io/<repo-name>/`
-
----
-
-## ⚖️ Official Source Priority & Copyright Notice
-
-Information is verified in strict accordance with the primary sources hierarchy:
-$$\text{Official UPPSC Portal} \longrightarrow \text{UP Government Orders} \longrightarrow \text{Standard Academic Sources}$$
-
-All study materials, explanations, practice questions, and drafting templates are originally created for academic guidance. Links to official UPPSC and Government of Uttar Pradesh portals are provided for statutory notices.
+## 🌐 Automated Workflows
+- `.github/workflows/deploy.yml`: Automatically runs `npm run build` and deploys `./dist` to GitHub Pages on pushes to `main`.
+- `.github/workflows/update-current-affairs.yml`: Scheduled daily workflow running `scripts/refresh-current-affairs.js`.

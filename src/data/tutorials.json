@@ -2342,5 +2342,125 @@
         }
       }
     ]
+  },
+  {
+    "id": "tut-art-culture-up-heritage",
+    "stage": "BOTH",
+    "paper": "PRE_PAPER_1_GS",
+    "moduleTitle": {
+      "hi": "खण्ड 2: भारतीय इतिहास, कला, स्थापत्य एवं उत्तर प्रदेश की विरासत",
+      "en": "Module 2: Indian Art, Culture, Architecture & UP Heritage"
+    },
+    "chapterNumber": "अध्याय 1.6",
+    "title": {
+      "hi": "भारतीय कला, मंदिर स्थापत्य (नागर/द्रविड़/बेसर), शास्त्रीय नृत्य, चित्रकला एवं उत्तर प्रदेश की सांस्कृतिक धरोहर",
+      "en": "Indian Art, Temple Architecture, Classical Dances, Paintings & Cultural Heritage of Uttar Pradesh (Nitin Singhania Guide)"
+    },
+    "subtitle": {
+      "hi": "नितिन सिंघानिया व ए.एल. बाशम के नोट्स से संकलित: सिंधु/मौर्य कला, मंदिर शैलियां, यूनेस्को स्थल, लोकनृत्य (चरकुला, राई, कर्मा) व घराने",
+      "en": "Synthesized from Nitin Singhania & A.L. Basham: Mauryan Pillars, Nagara-Dravida-Vesara Temples, UNESCO Sites, Paintings & UP Folk Culture"
+    },
+    "estimatedStudyTimeMinutes": 50,
+    "weightageQuestions": "5-7 प्रश्न (प्रारंभिक जीएस + मुख्य परीक्षा जीएस-I कला एवं संस्कृति)",
+    "importance": "CRITICAL",
+    "learningObjectives": [
+      {
+        "hi": "भारतीय मंदिर स्थापत्य की तीन प्रमुख शैलियों—नागर (उत्तर), द्रविड़ (दक्षिण) एवं बेसर (दक्कन)—के संरचनात्मक भेद समझना।",
+        "en": "Distinguish structural anatomy of Nagara, Dravida, and Vesara temple styles."
+      },
+      {
+        "hi": "मौर्य स्तंभों, अजंता-एलोरा गुफाओं, तथा भारतीय चित्रकला शैलियों (मुगल, राजस्थानी, पहाड़ी) की विशेषताएं स्मरण करना।",
+        "en": "Master Mauryan pillars, rock-cut caves (Ajanta-Ellora), and miniature painting schools."
+      },
+      {
+        "hi": "भारत के 8 शास्त्रीय नृत्यों (विशेषकर उत्तर भारत का कत्थक व लखनऊ/बनारस घराना) तथा हिंदुस्तानी-कर्नाटक संगीत परंपराओं का ज्ञान।",
+        "en": "Understand classical dance traditions (Kathak & Lucknow/Banaras Gharanas) and music systems."
+      },
+      {
+        "hi": "उत्तर प्रदेश के प्रमुख लोकनृत्य, लोकगीत, मेले व यूनेस्को विश्व धरोहर स्थलों का पूर्ण संकलन।",
+        "en": "Master UP folk dances (Charkula, Rai, Karma), fairs, and UNESCO World Heritage Monuments."
+      }
+    ],
+    "contentSections": [
+      {
+        "sectionId": "sec-temple-architecture",
+        "heading": {
+          "hi": "1. भारतीय मंदिर स्थापत्य की तीन शैलियाँ (नागर, द्रविड़, बेसर)",
+          "en": "1. Three Schools of Indian Temple Architecture"
+        },
+        "bodyMarkdown": {
+          "hi": "### 1. नागर शैली (Nagara Style - उत्तर भारत: हिमालय से विंध्य तक)\n• **प्रमुख विशेषताएं**: मंदिर ऊँचे चबूतरे (जगती) पर निर्मित; चारदीवारी या गोपुरम का अभाव; वक्राकार **रेखा-प्रसाद शिखर** जिसके शीर्ष पर **आमलक** व **कलश** होता है।\n• **पंचायतन शैली**: मुख्य देवगृह के चारों कोनों पर चार छोटे उप-मंदिर (उदा. **दशावतार मंदिर, देवगढ़ - ललितपुर (उ.प्र.)**, खजुराहो का कंदरिया महादेव, कोणार्क का सूर्य मंदिर)।\n• **उप-शैलियाँ**: ओडिशा शैली (जगन्नाथ पुरी, लिंगराज), खजुराहो/चंदेल शैली (दोहरे शिखर/उरुशृंग), सोलंकी शैली (मोढेरा सूर्य मंदिर - गुजरात)।\n\n### 2. द्रविड़ शैली (Dravida Style - दक्षिण भारत: कृष्णा से कन्याकुमारी तक)\n• **प्रमुख विशेषताएं**: मंदिर ऊँची चारदीवारी से घिरा होता है; भव्य प्रवेश द्वार जिसे **गोपुरम (Gopuram)** कहते हैं; पिरामिडनुमा सीढ़ीदार शिखर जिसे **विमान (Vimana)** कहते हैं; शीर्ष पर अष्टकोणीय गुंबद **स्तूपिका (Stupika)**; प्रांगण में जल कुंड अनिवार्य।\n• **उदाहरण**: बृहदेश्वर मंदिर (तंजौर - राजराज चोल I द्वारा ग्रेनाइट से निर्मित), मीनाक्षी मंदिर (मदुरै), महाबलीपुरम के रथ मंदिर (पल्लव काल)।\n\n### 3. बेसर शैली (Vesara Style - चालुक्य/कर्नाटक मिश्रित शैली)\n• नागर और द्रविड़ शैलियों का संकरित रूप (Hybrid of Nagara & Dravida); विंध्य से कृष्णा नदी के मध्य विकसित।\n• **उदाहरण**: पट्टदकल के मंदिर, बादामी, ऐहोल, तथा होयसल मंदिर (बेलूर व हलेबिड का ताराकृति विन्यास)।",
+          "en": "### Temple Architecture\n• Nagara (North): Curvilinear Shikhara with Amalaka/Kalasha, Panchayatan layout (Dashavatara temple at Deogarh, UP).\n• Dravida (South): Enclosed compound wall, massive Gopuram, stepped pyramidal Vimana, water tank (Brihadisvara temple).\n• Vesara (Deccan): Hybrid Chalukya/Hoysala star-shaped platforms."
+        }
+      },
+      {
+        "sectionId": "sec-sculptures-caves-paintings",
+        "heading": {
+          "hi": "2. गुफा स्थापत्य, मूर्तिकला (गांधार-मथुरा) एवं चित्रकला शैलियाँ",
+          "en": "2. Caves, Sculpture Schools (Gandhara-Mathura-Amravati) & Paintings"
+        },
+        "bodyMarkdown": {
+          "hi": "### मूर्तिकला की तीन प्रमुख शैलियाँ (कुषाण एवं सातवाहन काल)\n• **गांधार शैली**: यूनानी-रोमन (Greco-Roman) प्रभाव; नीले-भूरे बलुआ पत्थर व स्लेट का प्रयोग; बुद्ध के घुंघराले बाल, मूंछें, आध्यात्मिक मुद्रा व चुन्नटदार वस्त्र।\n• **मथुरा शैली (उत्तर प्रदेश में विकसित - अत्यंत महत्वपूर्ण!)**: पूर्णतः स्वदेशी भारतीय शैली; **चित्तीदार लाल बलुआ पत्थर (Spotted Red Sandstone)** का प्रयोग; बुद्ध की प्रसन्नचित्त मुद्रा, हिंदू (शिव/विष्णु), बौद्ध व जैन (तीर्थंकर) तीनों धर्मों की मूर्तियां; कनिष्क की सिरविहीन मूर्ति मथुरा संग्रहालय में सुरक्षित है।\n• **अमरावती शैली**: सातवाहन काल, सफेद संगमरमर, कथात्मक उभार (Narrative Art)।\n\n### प्रमुख गुफाएं एवं भित्तिचित्र\n• **बराबर गुफाएं (बिहार)**: अशोक द्वारा आजीवक संप्रदाय हेतु निर्मित (लोमस ऋषि गुफा - भारत की प्राचीनतम चट्टान-कर्तित गुफा)।\n• **अजंता गुफाएं (महाराष्ट्र - 29 गुफाएं)**: पूर्णतः बौद्ध धर्म से संबंधित; वाघोरा नदी के तट पर; फ्रेस्को (भित्तिचित्र) जातक कथाओं पर आधारित।\n• **एलोरा गुफाएं (34 गुफाएं)**: बौद्ध (1-12), हिंदू (13-29 - प्रसिद्ध एकाश्म कैलाशनाथ मंदिर, राष्ट्रकूट कृष्ण I द्वारा निर्मित) एवं जैन (30-34)।\n\n### भारतीय चित्रकला की मुख्य धाराएं\n• **मुगल चित्रकला**: हुमायूं ने मीर सैयद अली व अब्दुस समद को बुलाया; अकबर के काल में 'हम्ज़ानामा' व दास्तान-ए-अमीर हम्ज़ा; **जहांगीर** का काल मुगल चित्रकला का स्वर्णयुग (उस्ताद मंसूर पक्षी चित्रकार व बिशनदास)।\n• **राजस्थानी व पहाड़ी चित्रकला**: किशनगढ़ शैली ('बनी-ठनी' - भारत की मोनालिसा, निहाल चंद द्वारा निर्मित), कांगड़ा और बसोहली शैली।",
+          "en": "### Sculptures & Paintings\n• Mathura School (UP): Purely indigenous, spotted red sandstone, Buddhist + Hindu + Jain imagery.\n• Gandhara: Greco-Roman fusion, grey schist.\n• Ajanta (29 Buddhist caves) & Ellora (34 caves: Buddhist, Hindu Kailashnath, Jain).\n• Mughal Paintings reached zenith under Jahangir; Kishangarh school gave 'Bani-Thani'."
+        }
+      },
+      {
+        "sectionId": "sec-up-music-dance-heritage",
+        "heading": {
+          "hi": "3. उत्तर प्रदेश के शास्त्रीय/लोक नृत्य, संगीत घराने एवं यूनेस्को धरोहर",
+          "en": "3. UP Classical Dance, Music Gharanas, Folk Dances & UNESCO Heritage"
+        },
+        "bodyMarkdown": {
+          "hi": "### शास्त्रीय नृत्य एवं संगीत घराने\n• **कत्थक (Kathak)**: उत्तर प्रदेश का एकमात्र शास्त्रीय नृत्य। मुख्य केंद्र: **लखनऊ घराना** (वाजिद अली शाह के संरक्षण में विकसित — पं. बिरजू महाराज, शंभू महाराज, लच्छू महाराज) एवं **बनारस घराना** (जानकी प्रसाद व सितारा देवी)।\n• **उत्तर प्रदेश के प्रसिद्ध संगीत घराने**:\n  1. **आगरा घराना**: खुदा बख्श, फैयाज खान।\n  2. **किराना घराना (मुजफ्फरनगर/शामली)**: अब्दुल करीम खान, भीमसेन जोशी, गंगूबाई हंगल।\n  3. **बनारस घराना**: तबला (पं. किशन महाराज, गुदई महाराज), शहनाई (उस्ताद बिस्मिल्लाह खान), ठुमरी (गिरिजा देवी - 'ठुमरी की रानी')।\n  4. **अतरौली घराना (अलीगढ़)** व **रामपुर-सहसवान घराना**।\n\n### उत्तर प्रदेश के प्रमुख लोक नृत्य (UPPSC Prelims के सदाबहार प्रश्न!)\n• **चरकुला नृत्य (ब्रज क्षेत्र)**: सिर पर 108 जलते दीपकों का बहु-मंजिला पिरामिड/रथ का पहिया रखकर महिलाओं द्वारा किया जाने वाला नृत्य।\n• **रासलीला व मयूर नृत्य**: ब्रज क्षेत्र (मथुरा-वृंदावन)।\n• **धुरिया, राई एवं सैरा/शैरा नृत्य**: बुंदेलखंड क्षेत्र (कृषक व कुम्हार समुदायों द्वारा)।\n• **कर्मा एवं शैला नृत्य**: सोनभद्र एवं मिर्जापुर की खरवार जनजाति द्वारा।\n• **धोबिया नृत्य व कटघोड़वा नृत्य**: पूर्वांचल क्षेत्र।\n• **जोगिनी नृत्य**: अवध क्षेत्र (राम नवमी पर पुरुषों द्वारा महिला वेश में)।\n\n### उत्तर प्रदेश में यूनेस्को विश्व धरोहर स्थल (UNESCO World Heritage Sites)\n1. **आगरा का किला (1983)**\n2. **ताजमहल, आगरा (1983)**\n3. **फतेहपुर सीकरी (1986)**\n4. **अमूर्त सांस्कृतिक धरोहर (Intangible Heritage)**: प्रयागराज का **कुंभ मेला (2017)** एवं रामलीला।",
+          "en": "### UP Art & Cultural Matrix\n• Kathak: Lucknow (Birju Maharaj) and Banaras (Sitara Devi) Gharanas.\n• Music Gharanas: Banaras (Bismillah Khan, Girija Devi), Kirana (Bhimsen Joshi), Agra (Faiyaz Khan).\n• Folk Dances: Charkula (Braj - 108 oil lamps), Rai & Dhuria (Bundelkhand), Karma (Sonbhadra), Dhobiya (Purvanchal), Jogini (Awadh).\n• UNESCO Sites: Agra Fort, Taj Mahal, Fatehpur Sikri, and Kumbh Mela."
+        }
+      }
+    ],
+    "upSpecialAngle": {
+      "hi": "उत्तर प्रदेश भारतीय स्थापत्य व भक्ति आंदोलन की आधारभूमि है: देवगढ़ का दशावतार मंदिर (गुप्तकालीन नागर शिखर का प्राचीनतम प्रमाण), भीतरगांव का ईंट मंदिर (कानपुर), सारनाथ का धमेख स्तूप, तथा प्रयागराज-अयोध्या-काशी-मथुरा सांस्कृतिक चतुर्भुज।",
+      "en": "UP preserves India's earliest surviving brick/stone Nagara structures: Deogarh Dashavatara temple, Bhitargaon brick temple (Kanpur), and Sarnath Dhamekh Stupa."
+    },
+    "highYieldFactSheet": [
+      {
+        "termOrFact": {
+          "hi": "भातखंडे संस्कृति विश्वविद्यालय (लखनऊ)",
+          "en": "Bhatkhande Sanskriti University"
+        },
+        "explanation": {
+          "hi": "1926 में पं. विष्णु नारायण भातखंडे द्वारा 'मेरिस कॉलेज ऑफ म्यूजिक' के रूप में स्थापित, उत्तर प्रदेश की प्रमुख संगीत संस्थान।",
+          "en": "Founded in 1926 in Lucknow by Pt. Vishnu Narayan Bhatkhande."
+        }
+      },
+      {
+        "termOrFact": {
+          "hi": "उत्तर मध्य क्षेत्र सांस्कृतिक केंद्र (NCZCC)",
+          "en": "NCZCC Headquarters"
+        },
+        "explanation": {
+          "hi": "प्रयागराज (इलाहाबाद) में स्थित।",
+          "en": "Located in Prayagraj, Uttar Pradesh."
+        }
+      },
+      {
+        "termOrFact": {
+          "hi": "भीतरगांव का मंदिर (कानपुर)",
+          "en": "Bhitargaon Brick Temple"
+        },
+        "explanation": {
+          "hi": "गुप्त काल का भारत का प्राचीनतम सुरक्षित पक्की ईंटों से निर्मित मंदिर।",
+          "en": "Oldest surviving Gupta-era terracotta brick temple located in Kanpur Dehat."
+        }
+      },
+      {
+        "termOrFact": {
+          "hi": "भारत कला भवन संग्रहालय",
+          "en": "Bharat Kala Bhavan"
+        },
+        "explanation": {
+          "hi": "काशी हिंदू विश्वविद्यालय (BHU), वाराणसी में स्थित (1920 में राय कृष्णदास द्वारा स्थापित)।",
+          "en": "Located at Banaras Hindu University (BHU), Varanasi."
+        }
+      }
+    ]
   }
 ]

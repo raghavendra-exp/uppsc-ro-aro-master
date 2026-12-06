@@ -176,21 +176,21 @@
     "mainsRelevance": true,
     "color": "from-amber-600 to-red-700",
     "description": {
-      "hi": "गद्यांश शीर्षक, सारांश, रेखांकित अंश, शासकीय पत्र का सारणी रूप (टेबुलर फॉर्म), 9 प्रकार के पत्र-व्यवहार, प्रशासनिक शब्दावली, मुहावरे, कम्प्यूटर।",
-      "en": "Passage Précis, Govt Letter Tabular Précis, 9 Official Correspondence formats, Administrative Terminology, Idioms and Computer Knowledge."
+      "hi": "गद्यांश संक्षेपण (30M), सारणी रूप सार-लेखन (10M), 10 प्रकार के पत्राचार, प्रशासनिक शब्दावली, मुहावरे, वर्ण-विचार व मानक हिन्दी व्याकरण (200 अंक)।",
+      "en": "Passage Précis, Tabular Précis, 10 Official Correspondence formats, Admin Terminology, Idioms, Standard Grammar and Computer Knowledge (200 Marks)."
     },
     "recommendedBooks": ["UPPSC RO/ARO Mains Drafting Guide — Ghatna Chakra / Dheya IAS", "UP Secretariat Manual of Office Procedure"]
   },
   {
     "id": "mains-essay",
-    "title": { "hi": "मुख्य परीक्षा: हिन्दी निबंध (3 खंड, 600 शब्द)", "en": "Mains: Hindi Essay (3 Sections, 600 Words)" },
+    "title": { "hi": "मुख्य परीक्षा: हिन्दी निबंध (2 खण्ड, 800/1200 शब्द • 200 अंक)", "en": "Mains: Hindi Essay (2 Tiers, 800/1200 Words • 200 Marks)" },
     "icon": "PenTool",
     "prelimsQuestionsAvg": 0,
     "mainsRelevance": true,
     "color": "from-indigo-600 to-violet-800",
     "description": {
-      "hi": "खंड क (साहित्य-संस्कृति, सामाजिक, राजनीतिक), खंड ख (विज्ञान-पर्यावरण, अर्थव्यवस्था, कृषि-व्यापार), खंड ग (राष्ट्रीय-अंतर्राष्ट्रीय, आपदा, योजनाएं)।",
-      "en": "Section A (Literature/Culture, Social, Political), Section B (Science/Environment, Economy, Agriculture/Trade), Section C (National/International, Disasters, Plans)."
+      "hi": "खण्ड 1 (800 शब्द / 80 अंक: विज्ञान, पर्यावरण, अर्थव्यवस्था, कृषि व आपदा) तथा खण्ड 2 (1200 शब्द / 120 अंक: साहित्य, संस्कृति, सामाजिक-राजनीतिक व योजनाएं)।",
+      "en": "Section 1 (800w / 80M: Science, Env, Economy, Agri, Disasters) and Section 2 (1200w / 120M: Literature, Culture, Polity, Global Affairs, Schemes)."
     },
     "recommendedBooks": ["Nibandh Manjusha — Dheya IAS / Ghatna Chakra", "Drishti Essay Compendium", "Editorial Columns (Dainik Jagran Rashtriya Sanskaran)"]
   }

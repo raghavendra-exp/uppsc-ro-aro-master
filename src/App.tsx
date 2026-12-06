@@ -77,7 +77,7 @@ const AppContent: React.FC = () => {
       case 'essay':
         base.push(
           { label: { hi: 'मुख्य परीक्षा', en: 'Mains' }, onClick: () => setCurrentTab('mains') },
-          { label: { hi: '600 शब्द हिन्दी निबंध', en: 'Hindi Essay Lab' } }
+          { label: { hi: 'हिन्दी निबन्ध लैब (800 / 1200 शब्द)', en: 'Hindi Essay Lab (800/1200W)' } }
         );
         break;
       case 'inm-timeline':

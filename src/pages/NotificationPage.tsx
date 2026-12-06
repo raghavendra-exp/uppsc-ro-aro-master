@@ -18,11 +18,17 @@ import {
 import { useApp } from '../context/AppContext';
 import notificationsData from '../data/notifications.json';
 import sourcesData from '../data/sources.json';
+import currentAffairsData from '../data/current-affairs.json';
 
 export const NotificationPage: React.FC = () => {
   const { language } = useApp();
   const notif = notificationsData[0];
-  const [activeTab, setActiveTab] = useState<'vacancies' | 'dates-fees' | 'rules-eligibility' | 'cm-fellowship'>('vacancies');
+  const [activeTab, setActiveTab] = useState<'vacancies' | 'dates-fees' | 'rules-eligibility' | 'cm-fellowship' | 'current-affairs'>('vacancies');
+  const [selectedAnswers, setSelectedAnswers] = useState<Record<string, number>>({});
+
+  const handleSelectMcq = (key: string, idx: number) => {
+    setSelectedAnswers(prev => ({ ...prev, [key]: idx }));
+  };
 
   return (
     <div className="space-y-6 pb-12">
@@ -141,6 +147,17 @@ export const NotificationPage: React.FC = () => {
           }`}
         >
           {language === 'hi' ? 'मुख्यमंत्री फेलोशिप वेटेज नियम' : 'CM Fellowship Rules'}
+        </button>
+        <button
+          onClick={() => setActiveTab('current-affairs')}
+          className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all whitespace-nowrap flex items-center space-x-1.5 ${
+            activeTab === 'current-affairs'
+              ? 'bg-emerald-600 text-white shadow-md'
+              : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200'
+          }`}
+        >
+          <Sparkles className="w-3.5 h-3.5" />
+          <span>{language === 'hi' ? `समसामयिकी 2026 (${currentAffairsData.length})` : `Current Affairs 2026 (${currentAffairsData.length})`}</span>
         </button>
       </div>
 
@@ -373,6 +390,127 @@ export const NotificationPage: React.FC = () => {
                 <li>&nbsp;&nbsp;- 3 वर्ष या अधिक: <strong>6.0 अंक का सीधा वेटेज</strong></li>
               </ul>
             </div>
+          </div>
+        </div>
+      )}
+
+      {/* Tab 5: Current Affairs 2026 Digest & Interactive MCQs */}
+      {activeTab === 'current-affairs' && (
+        <div className="space-y-5">
+          <div className="bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800/60 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h2 className="text-base font-bold text-emerald-950 dark:text-emerald-200">
+                {language === 'hi' ? 'यूपी एवं राष्ट्रीय समसामयिकी डोजियर (2026 अद्यतन)' : 'UP & National Current Affairs Dossier (Updated Dec 2026)'}
+              </h2>
+              <p className="text-xs text-emerald-800/80 dark:text-emerald-300/80">
+                {language === 'hi' ? 'उ.प्र. बजट 2026-27, नए लिंक एक्सप्रेसवे, बुलेट ट्रेन कॉरिडोर, 18वां ब्रिक्स, COP31 एवं अभ्यास प्रश्न' : 'UP Budget 2026-27, Link Expressways, Bullet Train Corridor, BRICS 2026, COP31 & MCQs'}
+              </p>
+            </div>
+            <span className="text-xs font-mono font-bold px-3 py-1 rounded-full bg-emerald-600 text-white self-start sm:self-center">
+              Verified: 06/12/2026
+            </span>
+          </div>
+
+          <div className="space-y-5">
+            {currentAffairsData.map(ca => (
+              <div key={ca.id} className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm space-y-4">
+                <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100 dark:border-slate-800">
+                  <div className="space-y-1">
+                    <div className="flex items-center space-x-2">
+                      <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300">
+                        {ca.category}
+                      </span>
+                      <span className="text-[11px] font-mono text-slate-400">{ca.date}</span>
+                    </div>
+                    <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white font-hindi">
+                      {ca.title[language]}
+                    </h3>
+                  </div>
+                </div>
+
+                <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed font-hindi">
+                  {ca.summary100Words[language]}
+                </p>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70 space-y-1.5">
+                    <span className="text-xs font-bold text-slate-800 dark:text-slate-200 block">
+                      {language === 'hi' ? 'प्रमुख परीक्षा तथ्य (Key Facts):' : 'Key Exam Facts:'}
+                    </span>
+                    <ul className="space-y-1 text-xs text-slate-600 dark:text-slate-300 font-hindi">
+                      {ca.keyFacts.map((f, idx) => (
+                        <li key={idx} className="flex items-start space-x-1.5">
+                          <span className="text-amber-600 font-bold">•</span>
+                          <span>{f[language]}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div className="p-3.5 rounded-xl bg-amber-50/60 dark:bg-amber-950/20 border border-amber-200/70 dark:border-amber-900/50 space-y-2 text-xs">
+                    <div>
+                      <span className="font-bold text-amber-800 dark:text-amber-300 block">
+                        {language === 'hi' ? 'उ.प्र. एवं परीक्षा प्रासंगिकता:' : 'UP & Exam Relevance:'}
+                      </span>
+                      <p className="text-slate-700 dark:text-slate-300 mt-0.5 font-hindi">{ca.upRelevance[language]}</p>
+                      <p className="text-slate-600 dark:text-slate-400 mt-1 font-hindi">{ca.roAroRelevance[language]}</p>
+                    </div>
+                    <div className="pt-2 border-t border-amber-200/50 dark:border-amber-800/40 text-[11px] text-amber-900 dark:text-amber-200 font-medium">
+                      📌 {ca.revisionCard[language]}
+                    </div>
+                  </div>
+                </div>
+
+                {/* Interactive MCQs for this Current Affairs item */}
+                {ca.mcqs && ca.mcqs.length > 0 && (
+                  <div className="pt-3 border-t border-slate-100 dark:border-slate-800 space-y-3">
+                    <span className="text-xs font-bold text-indigo-700 dark:text-indigo-400 uppercase tracking-wider block">
+                      {language === 'hi' ? 'अभ्यास प्रश्न (Practice Quiz):' : 'Practice MCQ:'}
+                    </span>
+                    {ca.mcqs.map((mcq, mIdx) => {
+                      const qKey = `${ca.id}-${mIdx}`;
+                      const chosen = selectedAnswers[qKey];
+                      const answered = chosen !== undefined;
+                      return (
+                        <div key={qKey} className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700 space-y-2.5 text-xs">
+                          <div className="font-semibold text-slate-900 dark:text-white font-hindi">
+                            Q{mIdx + 1}. {mcq.question[language]}
+                          </div>
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            {mcq.options[language].map((opt, oIdx) => {
+                              const isCorrect = oIdx === mcq.answer;
+                              const isChosen = chosen === oIdx;
+                              let btnClass = 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:border-amber-400';
+                              if (answered) {
+                                if (isCorrect) {
+                                  btnClass = 'bg-emerald-50 dark:bg-emerald-950/60 border-emerald-500 text-emerald-900 dark:text-emerald-200 font-bold';
+                                } else if (isChosen) {
+                                  btnClass = 'bg-rose-50 dark:bg-rose-950/60 border-rose-500 text-rose-900 dark:text-rose-200';
+                                }
+                              }
+                              return (
+                                <button
+                                  key={oIdx}
+                                  onClick={() => handleSelectMcq(qKey, oIdx)}
+                                  className={`p-2.5 rounded-lg border text-left transition-all font-hindi ${btnClass}`}
+                                >
+                                  {String.fromCharCode(65 + oIdx)}. {opt}
+                                </button>
+                              );
+                            })}
+                          </div>
+                          {answered && (
+                            <div className="p-2.5 rounded-lg bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800 text-emerald-900 dark:text-emerald-200 font-hindi">
+                              <strong>{language === 'hi' ? 'व्याख्या:' : 'Explanation:'}</strong> {mcq.explanation[language]}
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+            ))}
           </div>
         </div>
       )}

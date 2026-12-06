@@ -234,8 +234,8 @@ export const Home: React.FC<HomeProps> = ({ onNavigateTab }) => {
             </div>
             <p className="text-xs text-amber-800/90 dark:text-amber-300/90 mt-0.5 leading-relaxed">
               {language === 'hi'
-                ? `नवीनतम विज्ञापन सं. ${activeNotif.officialNotificationNumber} • कुल 501 पद • ऑनलाइन आवेदन: ${activeNotif.keyDates.applicationStartDate} से ${activeNotif.keyDates.applicationClosingDate} तक। नया 800 अंक मुख्य परीक्षा पैटर्न।`
-                : `Official Advt ${activeNotif.officialNotificationNumber} • 501 Vacancies • Online Applications: ${activeNotif.keyDates.applicationStartDate} to ${activeNotif.keyDates.applicationClosingDate}. New 800-Mark Mains Pattern.`}
+                ? `नवीनतम विज्ञापन सं. ${activeNotif.officialNotificationNumber} • कुल 501 पद • आवेदन (26/11/2026) व संशोधन (03/12/2026) पूर्ण • प्रारंभिक परीक्षा तिथि शीघ्र घोषित (नया 800 अंक मुख्य परीक्षा पैटर्न)।`
+                : `Official Advt ${activeNotif.officialNotificationNumber} • 501 Vacancies • Applications & Form Corrections (03/12/2026) Closed • Prelims Date Awaited (New 800-Mark Mains Pattern).`}
             </p>
           </div>
         </div>
@@ -461,6 +461,59 @@ export const Home: React.FC<HomeProps> = ({ onNavigateTab }) => {
           <span className="text-xs font-bold text-emerald-700 dark:text-emerald-400 flex items-center">
             {language === 'hi' ? 'फास्ट रिवीजन करें' : 'Fast Revision'} <ArrowRight className="w-3.5 h-3.5 ml-1" />
           </span>
+        </div>
+      </section>
+
+      {/* Latest 2026 Current Affairs Spotlight */}
+      <section className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm space-y-4">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-100 dark:border-slate-800">
+          <div className="flex items-center space-x-2">
+            <TrendingUp className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
+            <div>
+              <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+                {language === 'hi' ? 'अद्यतन समसामयिकी 2026 (Current Affairs Spotlight)' : 'Latest Current Affairs 2026 Spotlight'}
+              </h2>
+              <p className="text-xs text-slate-500 dark:text-slate-400">
+                {language === 'hi' ? 'उ.प्र. बजट 2026-27, लिंक एक्सप्रेसवे, 18वां ब्रिक्स, COP31 एवं अभ्यास प्रश्न' : 'UP Budget 2026-27, Link Expressways, 18th BRICS, COP31 & Practice MCQs'}
+              </p>
+            </div>
+          </div>
+          <button
+            onClick={() => onNavigateTab('notices')}
+            className="text-xs font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/50 hover:bg-emerald-100 px-3 py-1.5 rounded-lg flex items-center space-x-1 self-start sm:self-center transition-colors"
+          >
+            <span>{language === 'hi' ? `सभी ${currentAffairsData.length} डोजियर देखें` : `View All ${currentAffairsData.length} Dossiers`}</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </button>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          {currentAffairsData.slice(0, 3).map(ca => (
+            <div
+              key={ca.id}
+              onClick={() => onNavigateTab('notices')}
+              className="p-4 rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/40 hover:border-emerald-400 dark:hover:border-emerald-600/60 transition-all cursor-pointer flex flex-col justify-between space-y-2"
+            >
+              <div className="space-y-1.5">
+                <div className="flex items-center justify-between text-[10px]">
+                  <span className="font-bold uppercase text-amber-700 dark:text-amber-400 bg-amber-100/80 dark:bg-amber-950/50 px-2 py-0.5 rounded">
+                    {ca.category}
+                  </span>
+                  <span className="font-mono text-slate-400">{ca.date}</span>
+                </div>
+                <h3 className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white line-clamp-2 font-hindi">
+                  {ca.title[language]}
+                </h3>
+                <p className="text-[11px] text-slate-600 dark:text-slate-400 line-clamp-2 font-hindi">
+                  {ca.revisionCard[language]}
+                </p>
+              </div>
+              <div className="pt-2 border-t border-slate-200/60 dark:border-slate-700/60 text-[11px] font-semibold text-emerald-700 dark:text-emerald-400 flex items-center justify-between">
+                <span>{language === 'hi' ? 'विवरण व MCQ हल करें' : 'Read & Solve MCQ'}</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </div>
+            </div>
+          ))}
         </div>
       </section>
     </div>

@@ -82,24 +82,24 @@ export const Roadmap: React.FC<RoadmapProps> = ({ onNavigateTab }) => {
     {
       level: 7,
       title: { hi: "मुख्य परीक्षा: हिन्दी एवं आलेखन लैब", en: "Mains Hindi & Drafting Lab" },
-      desc: { hi: "शासकीय/अर्धशासकीय पत्र, कार्यालय ज्ञाप, परिपत्र, सारणी रूप सार व प्रशासनिक शब्दावली।", en: "9 official correspondence formats, tabular précis & administrative vocabulary." },
+      desc: { hi: "10 शासकीय पत्राचार प्रारूप, सारणी रूप, केन्द्रीय मानक व्याकरण एवं ARO टंकण (25 WPM)।", en: "10 official correspondence formats, tabular précis, Manak Vyakaran & ARO Typing." },
       targetTab: 'drafting',
       icon: FileText,
       color: "from-amber-600 to-orange-700"
     },
     {
       level: 8,
-      title: { hi: "मुख्य परीक्षा: 600 शब्द निबंध लैब", en: "Mains 600-Word Essay Lab" },
-      desc: { hi: "साहित्य/संस्कृति, विज्ञान/अर्थव्यवस्था, आपदा/योजनाएं (3 निबंध x 40 अंक = 120 अंक)।", en: "Sections A, B, C structured essay frameworks, UP perspective & word-counter." },
+      title: { hi: "मुख्य परीक्षा: 200 अंक निबंध लैब (800 / 1200 शब्द)", en: "Mains 200-Mark Essay Lab (800/1200W)" },
+      desc: { hi: "खण्ड 1 (80 अंक / 800 शब्द) + खण्ड 2 (120 अंक / 1200 शब्द) — 20 मॉडल निबंध व PESTLE रूपरेखा।", en: "Section 1 (80M/800w) + Section 2 (120M/1200w) — 20 model essays & blueprints." },
       targetTab: 'essay',
       icon: PenTool,
       color: "from-indigo-600 to-blue-700"
     },
     {
       level: 9,
-      title: { hi: "संपूर्ण मुख्य परीक्षा सिमुलेशन", en: "Complete Mains Simulation" },
-      desc: { hi: "400 अंक: GS (120) + हिन्दी आलेखन (100) + शब्दावली (60) + निबंध (120)।", en: "Full 400 marks multi-paper Mains examination simulation." },
-      targetTab: 'mocks',
+      title: { hi: "संपूर्ण 800 अंक मुख्य परीक्षा सिमुलेशन", en: "Complete 800-Mark Mains Simulation" },
+      desc: { hi: "GS-I (200) + GS-II व नीतिशास्त्र (200) + हिन्दी व आलेखन (200) + निबंध (200) = 800 अंक।", en: "4 Conventional Papers: GS-I (200) + GS-II (200) + Drafting (200) + Essay (200)." },
+      targetTab: 'mains',
       icon: Award,
       color: "from-emerald-600 to-teal-700"
     },
